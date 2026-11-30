@@ -1,0 +1,27 @@
+# Studio 5000: archivos temporales y copias de respaldo automáticas
+*.Sem
+*.Wrk
+*.BAK*.ACD
+*.BAK*.acd
+*_BAK*.ACD
+
+# NX: archivos temporales y de bloqueo
+*.prt.lck
+*.syslog
+
+# Máquina virtual (nunca subir al repositorio)
+*.vmdk
+*.vmx
+*.vmem
+*.vmsn
+*.nvram
+*.zip.0*
+
+# Sistema operativo y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+.vscode/
+__pycache__/
+*.pyc
