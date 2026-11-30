@@ -78,6 +78,7 @@ Herramienta: [`herramientas/perfil_trapezoidal.py`](herramientas/perfil_trapezoi
 ## Archivos que necesitas
 
 Los archivos pesados se distribuyen por Google Classroom y no están en este repositorio.
+Puedes consultar el siguiente Drive para su descarga (https://drive.google.com/drive/folders/1z1yvjkO-WisY2mIZHOyFzvlU-J-FBsGl?usp=drive_link)
 
 | Archivo | Dónde | Para qué |
 | --- | --- | --- |
