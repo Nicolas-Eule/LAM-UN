@@ -152,7 +152,7 @@ LAM-UN/
 ## Normas del laboratorio
 
 > [!WARNING]
-> Ningún tablero se energiza y ningún eje se mueve sin la autorización del docente o del monitor.
+> Ningún tablero se energiza y ningún actuador se mueve sin la autorización del docente o del monitor.
 
 - Uso obligatorio de elementos de protección personal, según la señalización del laboratorio.
 - Se cablea y se modifica un tablero **solo sin tensión**. Antes de energizar, el montaje lo revisa el docente o el monitor.
