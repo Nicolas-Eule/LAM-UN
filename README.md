@@ -4,7 +4,7 @@
 Facultad de Ingeniería · Departamento de Ingeniería Mecánica y Mecatrónica · Laboratorio 411-101
 
 <p align="center">
-  <img src=".github/assets/img/laboratorio-automatizacion-maquinas-411-101.jpg" alt="Laboratorio de Automatización de Máquinas 411-101: tableros PAC CompactLogix, tablero HMI, banco de control de motores y panel neumático SMC" width="100%">
+  <img src="assets/img/laboratorio-automatizacion-maquinas-411-101.jpg" alt="Laboratorio de Automatización de Máquinas 411-101: tableros PAC CompactLogix, tablero HMI, banco de control de motores y panel neumático SMC" width="100%">
 </p>
 <p align="center"><sub>Laboratorio 411-101: tableros de control con PAC (rotulados con su número y dirección IP), tablero HMI, banco de control de motores y panel de entrenamiento neumático.</sub></p>
 
@@ -45,7 +45,7 @@ flowchart TB
 Un tablero de control de motores separa dos circuitos: el de **mando**, que decide cuándo arranca y para el motor, y el de **potencia**, que le entrega la energía. El banco del laboratorio tiene los elementos de un tablero industrial típico:
 
 <p align="center">
-  <img src=".github/assets/img/tablero-control-de-motores.jpg" alt="Banco de control de motores del laboratorio con sus componentes señalados: minibreakers bifásico y tripolar, fuente de alimentación, contactor, riel DIN, pilotos, pulsadores, pulsador de emergencia, selector, borneras, guardamotor, variador de frecuencia, arrancador suave, relé térmico y motor AC" width="90%">
+  <img src="assets/img/tablero-control-de-motores.jpg" alt="Banco de control de motores del laboratorio con sus componentes señalados: minibreakers bifásico y tripolar, fuente de alimentación, contactor, riel DIN, pilotos, pulsadores, pulsador de emergencia, selector, borneras, guardamotor, variador de frecuencia, arrancador suave, relé térmico y motor AC" width="90%">
 </p>
 <p align="center"><sub>Banco de control de motores del laboratorio y sus componentes.</sub></p>
 
